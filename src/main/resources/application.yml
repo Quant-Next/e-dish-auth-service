@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: auth-service
+  profiles:
+    active: local
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8086
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.edish: DEBUG
